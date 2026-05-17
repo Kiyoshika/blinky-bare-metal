@@ -1,7 +1,11 @@
 # Blinky (Bare Metal)
 This is a minimal bare metal implementation of blinking an LED every second using GPIO and a general purpose timer (TIM2) on an STM32F411CEUx board.
 
-(TODO: show video)
+
+
+https://github.com/user-attachments/assets/0744de4d-591e-4740-9000-a83b4bca5354
+
+
 
 ## Building
 To build this project, ensure you have the ARM toolchain `arm-none-eabi-gcc` to compile. Then, from project root:
