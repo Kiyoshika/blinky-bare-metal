@@ -1,3 +1,7 @@
 build/
 *.swo
 *.swp
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake

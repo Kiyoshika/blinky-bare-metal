@@ -6,10 +6,10 @@ This is a minimal bare metal implementation of blinking an LED every second usin
 ## Building
 To build this project, ensure you have the ARM toolchain `arm-none-eabi-gcc` to compile. Then, from project root:
 1. `mkdir build` (stay in root)
-2. `cmake --build build -DCMAKE_TOOLCHAIN_FILE=cubeide-gcc.cmake .` (from root)
-3. `cd build && make`
+2. `cmake -B build -DCMAKE_TOOLCHAIN_FILE=cubeide-gcc.cmake` (include `-DCMAKE_BUILD_TYPE=Debug` if you plan on debugging)
+3. `cmake --build build` (from root)
 
-This will generate a `blinky-bare-metal.elf` file to flash on your MCU.
+This will generate a `blinky-bare-metal.elf` file in `build/` to flash on your MCU.
 
 Load up STM32CubeProgrammer (or whatever you use) and flash the board!
 
